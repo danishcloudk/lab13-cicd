@@ -140,7 +140,7 @@ function App() {
               <div className="form-heading"><strong>Send a message</strong><span>DEMO FORM</span></div>
               {submitted && <div className="form-success"><CheckCircle2 size={17}/> Thanks! Your demo message was submitted locally.</div>}
               <label>Your name<input required type="text" placeholder="Enter your name" value={form.name} onChange={e => setForm({...form, name: e.target.value})}/></label>
-              <label>Email address<input required type="email" placeholder="you@example.com" value={form.email} onChange={e => setForm({...form, email: e.target.value})}/></label>
+              <label>Emails address<input required type="email" placeholder="you@example.com" value={form.email} onChange={e => setForm({...form, email: e.target.value})}/></label>
               <label>Message<textarea required rows="4" placeholder="Write your message..." value={form.message} onChange={e => setForm({...form, message: e.target.value})}/></label>
               <button className="button button-primary submit-button" type="submit">Send message <ArrowUpRight size={17}/></button>
             </form>
